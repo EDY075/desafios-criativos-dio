@@ -57,4 +57,4 @@ Os exemplos são conceituais e não incluem feedbacks reais de clientes. `.env`,
 
 **Edmilson Gomes** — estudante de cibersegurança com foco em Blue Team e segurança da informação.
 
-Este repositório ainda não possui uma licença de código aberto definida.
+Licenciado sob a licença MIT — veja o arquivo LICENSE.
